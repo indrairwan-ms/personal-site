@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Eyebrow from '../../components/Eyebrow.astro';
 import PhotoSticker from '../../components/PhotoSticker.astro';
@@ -17,17 +18,38 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 
+// Reading time from the raw markdown, at ~225 words a minute.
+const words = (post.body ?? '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').split(/\s+/).filter(Boolean).length;
+const readingMinutes = Math.max(1, Math.round(words / 225));
+
+const postUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const schemaImage = post.data.coverImage
+  ? new URL((await getImage({ src: post.data.coverImage, width: 1200, height: 630, fit: 'cover' })).src, Astro.site).toString()
+  : undefined;
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.data.title,
+  description: post.data.description || undefined,
+  datePublished: post.data.date.toISOString().slice(0, 10),
+  author: { '@type': 'Person', name: 'Indra Irwan', url: 'https://www.indrairwan.com' },
+  image: schemaImage,
+  mainEntityOfPage: postUrl,
+  url: postUrl,
+};
+
 function formatDate(d: Date) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 }
 ---
 <BaseLayout title={post.data.title} description={post.data.description || undefined} image={post.data.coverImage} imageAlt={post.data.coverImageAlt} type="article" publishedTime={post.data.date}>
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <article class="container post">
     <header class="post__header">
       <Eyebrow text="Personal opinions" />
       <h1 class="reveal">{post.data.title}</h1>
       <p class="post__meta reveal">
-        <time datetime={post.data.date.toISOString().slice(0, 10)}>{formatDate(post.data.date)}</time> &middot; Indra Irwan
+        <time datetime={post.data.date.toISOString().slice(0, 10)}>{formatDate(post.data.date)}</time> &middot; Indra Irwan &middot; {readingMinutes} min read
       </p>
       {post.data.description && <p class="post__dek reveal">{post.data.description}</p>}
 
@@ -75,14 +97,21 @@ function formatDate(d: Date) {
     color: var(--color-text-soft);
     margin-top: 1rem;
   }
+  /* Standfirst: the post description. No side border, so it can't be
+     mistaken for a pull quote (those keep the red left rule). */
   .post__dek {
     margin-top: 1.5rem;
-    padding-left: 1.1rem;
-    border-left: 3px solid var(--color-mark);
-    font-size: 1.2rem;
-    font-style: italic;
+    font-size: clamp(1.15rem, 1rem + 0.5vw, 1.4rem);
     line-height: 1.5;
     color: var(--color-text-soft);
+  }
+  .post__dek::after {
+    content: '';
+    display: block;
+    width: 3rem;
+    height: 3px;
+    margin-top: 1.5rem;
+    background: var(--color-mark);
   }
   .post__body {
     margin-top: 2.5rem;
@@ -93,12 +122,70 @@ function formatDate(d: Date) {
     margin-top: 2.5rem;
     margin-bottom: 1rem;
   }
+  .post__body :global(h3) {
+    font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+    margin-top: 2rem;
+    margin-bottom: 0.6rem;
+  }
   .post__body :global(p) { margin-bottom: 1.4em; }
   .post__body :global(a) {
     color: var(--color-mark);
     text-decoration-thickness: 1px;
   }
   .post__body :global(blockquote p) { margin-bottom: 0.4em; }
+  /* Info boxes: a blockquote that holds a list (timeline, glossary) renders
+     as a strip of lined notebook paper taped into the page. */
+  .post__body :global(blockquote:has(> ul)) {
+    --rule: 1.9em;
+    position: relative;
+    margin: 2.5em 0 2em;
+    padding: var(--rule) 1.4em calc(var(--rule) * 0.6) 3.4em;
+    border: 0;
+    border-radius: 2px;
+    background:
+      linear-gradient(90deg, transparent 2.3em, rgba(var(--color-mark-rgb), 0.55) 2.3em, rgba(var(--color-mark-rgb), 0.55) calc(2.3em + 1.5px), transparent calc(2.3em + 1.5px)),
+      repeating-linear-gradient(transparent 0 calc(var(--rule) - 1px), #c7d9ee calc(var(--rule) - 1px) var(--rule))
+        0 calc(var(--rule) * 0.05) / 100% var(--rule),
+      #fffefa;
+    box-shadow: 0 1px 2px rgba(22, 20, 18, 0.08), 0 6px 18px -8px rgba(22, 20, 18, 0.25);
+    transform: rotate(-0.5deg);
+    font-family: var(--font-body);
+    font-size: 0.92em;
+    line-height: var(--rule);
+  }
+  .post__body :global(blockquote:has(> ul))::before {
+    content: '';
+    position: absolute;
+    top: -0.75em;
+    left: 50%;
+    width: 7em;
+    height: 1.5em;
+    transform: translateX(-50%) rotate(-2.5deg);
+    background: color-mix(in srgb, var(--color-highlight) 80%, transparent);
+    box-shadow: 0 1px 2px rgba(22, 20, 18, 0.08);
+  }
+  .post__body :global(blockquote:has(> ul) > p:first-child) {
+    font-family: var(--font-accent);
+    font-size: 1em;
+    line-height: var(--rule);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-mark);
+    margin: 0;
+  }
+  .post__body :global(blockquote:has(> ul) > p:first-child strong) { font-weight: 400; }
+  .post__body :global(blockquote:has(> ul) ul) { margin: 0; padding-left: 1.1em; }
+  .post__body :global(blockquote:has(> ul) li) { margin: 0; line-height: var(--rule); }
+  /* Photo credits: an all-italic paragraph right after an image that links a
+     Creative Commons licence or dedication. Scoped this tightly so ordinary
+     italic lines that follow images in older posts keep their body style. */
+  .post__body :global(p:has(> img)) { margin-bottom: 0.6em; }
+  .post__body :global(p:has(> img) + p:has(> em:only-child a[href*="creativecommons.org"])) {
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: var(--color-text-soft);
+    margin-bottom: 2em;
+  }
   .post__footer {
     margin-top: 3.5rem;
     padding-top: 2rem;
