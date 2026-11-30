@@ -43,7 +43,7 @@ function formatDate(d: Date) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 }
 ---
-<BaseLayout title={post.data.title} searchTitle={post.data.searchTitle || undefined} description={post.data.description || undefined} image={post.data.coverImage} imageAlt={post.data.coverImageAlt} type="article" publishedTime={post.data.date}>
+<BaseLayout noAI title={post.data.title} searchTitle={post.data.searchTitle || undefined} description={post.data.description || undefined} image={post.data.coverImage} imageAlt={post.data.coverImageAlt} type="article" publishedTime={post.data.date}>
   <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <article class="container post">
     <header class="post__header">
