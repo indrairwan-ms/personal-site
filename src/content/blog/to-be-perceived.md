@@ -1,7 +1,7 @@
 ---
 title: "To Be Perceived"
 date: "2023-06-30"
-description: ""
+description: "From skipping picture day to chasing the myth of the Model Malay, on learning to be seen on my own terms."
 ---
 
 ## I

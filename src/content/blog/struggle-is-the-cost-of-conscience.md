@@ -118,11 +118,11 @@ But accepting that everything will happen in its own time, here or in the hereaf
 
 ### Sort yourself out first
 
-You have to strive against your own self, what Muslims call *jihad al-nafs*. If your own discipline and faith are in pieces, the cynicism outside will hollow you out fast. That means knowing when to ground yourself, protecting your sleep, and knowing when to step back from the noise.
+You have to strive against your own self, what Muslims call *jihad al-nafs*. If your own discipline and faith are in pieces, the cynicism outside will hollow you out fast. That means knowing when to ground yourself, protecting your sleep, and knowing when to [step back from the noise](/blog/the-weight-of-the-feed).
 
 ### Keep speaking up
 
-Those in power count on your short attention span. In two weeks there’ll be a fresh scandal, and today’s uproar will feel like old news—so keep naming it plainly, even when you feel like a broken record. Repeat it until it sticks.
+Those in power count on your short attention span. In two weeks there’ll be a fresh scandal, and today’s uproar will feel like old news—so [keep naming it plainly](/blog/dont-look-away), even when you feel like a broken record. Repeat it until it sticks.
 
 ### Work where your weight counts
 

@@ -2,10 +2,7 @@
 title: 'Deconstructing A System (Part 1: Me Vs We)'
 date: 2026-01-02
 description: >-
-  History is a cycle of rising solidarity and falling individualism. For
-  empires, they don't just collapse from external pressure — they hollow out
-  from within. And now, the stage is set for the next great decline, and
-  reclaiming the collective is our only path forward.
+  Empires don't just collapse from outside pressure; they hollow out from within. Why reclaiming the collective is our only way forward.
 ---
 ## I: Why Do Empires Collapse
 

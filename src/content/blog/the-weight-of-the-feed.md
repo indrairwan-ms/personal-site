@@ -2,17 +2,15 @@
 title: The Weight of The Feed
 date: 2026-09-20
 description: >-
-  Between doomscrolling, compassion fatigue, information overload, and political
-  awareness, how do we stay engaged without burning out? How do we continue to
-  care after constant exposure to global news and social media 
+  How do we keep caring about the world without burning out on the feed?
 coverImage: ./the-weight-of-the-feed/coverImage.png
 coverImageAlt: >-
-  A person holding a mobile phone, surrounded by illustrations of
-  internet-related icons
+  Two hands holding a glowing phone at night, surrounded by floating message and
+  chat-bubble icons, with the title "The Weight of the Feed" and indrairwan.com.
 ---
-## ![A crowd of people in plain white T-shirts, each looking down at a phone in their hands, absorbed and disconnected from one another.](./the-weight-of-the-feed/Untitled-design-5.png)
+![A crowd of people in plain white T-shirts, each looking down at a phone in their hands, absorbed and disconnected from one another.](./the-weight-of-the-feed/Untitled-design-5.png)
 
-## **I: The Collapse We’re Seeing**
+## I: The Collapse We’re Seeing
 
 \
 For the past three years, I’d like to think that I’ve been consistent in posting and sharing about the horrors happening in the world. Sometimes I hesitate, because I fear it’d be seen as me claiming moral superiority. And sometimes I wonder, what’s the point? Everyone seems like they have other things to worry about, while I keep seeing disasters and tragedies.&nbsp;
@@ -27,7 +25,7 @@ Maybe my feed makes it look worse than it is. But these posts are still showing 
 
 Scroll a little further, though, and it’s posts of ordinary life again, as if everything is fine.
 
-## **II: No Room to Be Oblivious**
+## II: No Room to Be Oblivious
 
 \
 Forgive me for pointing out the disconnect. It’s just that I’ve been experiencing so much cognitive dissonance that sometimes I wonder, “Am I crazy for focusing on all of this?” But if I'm questioning my sanity for caring, can’t I also question why more of us aren't outraged?
@@ -38,7 +36,7 @@ Or maybe it’s the algorithmic bubbles that trap us all. I’m in one, so other
 
 Then again, surely they’d have an inkling. The bubbles aren’t perfect. Suffering has a way of eventually seeping into our collective consciousness. In that sense, I think we’ve all lost the privilege of staying oblivious.&nbsp;&nbsp;
 
-## **III: Our Survival Instincts**
+## III: Our Survival Instincts
 
 If all of us, to an extent, *know* what’s happening, why aren’t our reactions bigger?
 
@@ -67,7 +65,7 @@ The more cynical take is that there are people who know what's happening, know w
 
 In a world where corporations and colonisers are actively trying to extract as much of our value as possible (and slowly killing us in the process), some people might find it easier to pledge fealty to our capitalist overlords. Perhaps their survival instincts are pushing them to find more ways to show loyalty to people at the top, in the hope that they won’t be lumped in with the rest of us plebeians. So they consume, they revel, and, whether they mean to or not, they make the rest of us feel like the crazy ones.
 
-## **IV: We’re All Just… Tired**
+## IV: We’re All Just… Tired
 
 On the other hand, there is a kinder reading of what some might label as apathy.&nbsp;
 
@@ -85,9 +83,9 @@ That could also be another tool of the system. While it drops bombs in one part 
 
 When exhaustion takes over, some of us simply give up. And you know what? Surrender sure looks a lot like indifference.&nbsp;
 
-## **V: A Way Forward**
+## V: A Way Forward
 
-I wrote [another post similar to this](https://www.indrairwan.com/blog/two-years-of-suffering) about a year ago. To be honest, the post back then was laced with outrage at the lack of other people’s outrage. While I’d like to say I have outgrown that sentiment, I have to admit there is still a tinge of bitterness.&nbsp;
+I wrote [another post similar to this](/blog/two-years-of-suffering) about a year ago. To be honest, the post back then was laced with outrage at the lack of other people’s outrage. While I’d like to say I have outgrown that sentiment, I have to admit there is still a tinge of bitterness.&nbsp;
 
 What’s changed is that I have come to accept that anger is not the only yardstick for caring. Some people are privately grieving. Some are financially or physically constrained. They might even be doing the work of resistance away from phone screens.&nbsp;
 
@@ -101,7 +99,7 @@ There is only so much of ourselves to go around, and there are always more and m
 
 Caring sustainably means grounding ourselves first. That might look like taking a few slow breaths before opening an app, or putting the phone down. It can be in the form of a prayer, journaling, or a long walk. Whatever form it takes, the point is to remind ourselves that we’re still here and still able to act. That we can't help anyone if we're drowning.
 
-Once we've found our footing, it gets easier to see that the feed doesn't have to run us. We can follow fewer, better sources, and mute those that leave us perpetually spiralling. We don’t look away, but we choose how we look.
+Once we've found our footing, it gets easier to see that the feed doesn't have to run us. We can follow fewer, better sources, and mute those that leave us perpetually spiralling. We [don’t look away](/blog/dont-look-away), but we choose how we look.
 
 We must also accept that no one can carry every tragedy at once. Instead, we can pick one or two causes to focus on. Learn the history, listen to the people on the ground, and keep showing up.&nbsp;
 

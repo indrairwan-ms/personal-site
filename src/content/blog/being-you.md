@@ -1,7 +1,7 @@
 ---
 title: "Being You"
 date: "2023-06-30"
-description: ""
+description: "“Be yourself” is easy advice. But how do you do it when you’re not even sure who you are?"
 ---
 
 ## I
@@ -16,7 +16,7 @@ When I was younger, I used to live by, "Love me or leave me". It was a way to se
 
 ## III
 
-At some point in our lives, we feel the tendency to stop growing. We become comfortable with one version of ourselves, staying the same and refusing to evolve.
+At some point in our lives, we feel the tendency to [stop growing](/blog/being-you-after-25). We become comfortable with one version of ourselves, staying the same and refusing to evolve.
 
 ## IV
 

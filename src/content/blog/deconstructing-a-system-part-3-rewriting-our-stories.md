@@ -2,9 +2,7 @@
 title: 'Deconstructing A System (Part 3): Rewriting Our Stories'
 date: 2026-04-10
 description: >-
-  In the final part of this series on deconstructing systems, we explore how to
-  reclaim your identity from the marketplace and move from isolation toward
-  intentional interdependence, without losing your autonomy.
+  How to reclaim your identity from the marketplace and move from isolation to interdependence, without losing your autonomy.
 ---
 ## I: Individuality Is Not The Problem
 

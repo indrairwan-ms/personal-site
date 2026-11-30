@@ -39,7 +39,7 @@ The movie isn't entirely about binaries. It's not really about women against men
 
 ## VI
 
-The film made an impression on me (I watched it twice and bought the Ken hoodie), simply because it is a story of our journey to understanding ourselves and our purpose. The movie's main song said it all. "What Was I Made For?" If you have done any sort of introspection at all, the question should sound familiar.
+The film made an impression on me (I watched it twice and bought the Ken hoodie), simply because it is a story of our journey to [understanding ourselves](/blog/being-you) and our purpose. The movie's main song said it all. "What Was I Made For?" If you have done any sort of introspection at all, the question should sound familiar.
 
 At different points in our lives, we will question ourselves about how we live, work, interact, and exist. These questions can lead to a desire to dismantle systems. They might make us want to go against patterns and pathways. Or they could push us towards building supportive communities that exist outside of established society.
 

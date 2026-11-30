@@ -46,7 +46,7 @@ Now, it’s a velvet-roped lounge where everyone has to show ID, pay a cover cha
 
 It’s no longer an adventure. It’s a spectator sport. We don't explore; we are fed. And in this endless buffet of same-y content, I wonder, did the algorithm choke our curiosity, or did it also kill serendipity?
 
-You already know how much I side-eye algorithms. To me, they only feed (get it?) into what people already believe and like. With every scroll, we are trained to become starved for more dopamine hits, filled with more anxiety and grievance because outrage and anxiety keep us watching.
+You [already know](/blog/the-weight-of-the-feed) how much I side-eye algorithms. To me, they only feed (get it?) into what people already believe and like. With every scroll, we are trained to become starved for more dopamine hits, filled with more anxiety and grievance because outrage and anxiety keep us watching.
 
 That's how serendipity dies.
 

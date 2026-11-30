@@ -2,14 +2,11 @@
 title: 'Deconstructing A System (Part 2: The Capitalism Cataclysm)'
 date: 2026-01-12
 description: >-
-  A person who belongs to a village is a person who shares; a person who stands
-  alone is a person who must buy everything. From the 16th-century Enclosure
-  Acts to the modern personal brand, discover how capitalism turns our human
-  need for connection into a never-ending shopping cart.
+  How capitalism turns our need for connection into a never-ending shopping cart, from the Enclosure Acts to the personal brand.
 ---
 ## I: The Architecture Of Isolation
 
-Why does the system we live in push us towards hyper-individualism? It is because the system itself is inherently fragile. It is built on principles fundamentally incompatible with a natural way of life. To survive, the system must convince us that we need it more than it needs us. A true community stands in the way of that dependency.
+Why does the system we live in push us towards [hyper-individualism](/blog/deconstructing-a-system-me-vs-we)? It is because the system itself is inherently fragile. It is built on principles fundamentally incompatible with a natural way of life. To survive, the system must convince us that we need it more than it needs us. A true community stands in the way of that dependency.
 
 So, the system began to market our individuality back to us as our most precious asset. To protect this individuality, we were told we could rely only on the marketplace for our emotional and physical survival.
 
@@ -73,4 +70,4 @@ The best part? We keep getting convinced that capitalism will eventually work. W
 
 I've seen it many times before. People who spend thousands on bags to fix their identity crisis. People who flaunt fat cheques while managing chronic burnouts. People who travel from country to country to find themselves, only to find mounting credit card debt. It's not their fault. They're looking to solve real problems: anxiety, stress, insecurity. In the current structure we operate in, capitalism can deceptively feel like the only solution. So, what's the alternative?
 
-That's what we'll talk about in Part 3.
+That's what we'll talk about in [Part 3](/blog/deconstructing-a-system-part-3-rewriting-our-stories).
