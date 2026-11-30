@@ -6,9 +6,7 @@ description: >-
   longer the same. 
 coverImage: ./the-internet-i-miss/coverImage.png
 coverImageAlt: >-
-  Illustration of a white computer monitor displaying the word "hello?",
-  connected by a curly cord to a white rotary telephone, against a blue sky with
-  stars.
+  Hand-drawn illustration of an old computer monitor with a softly glowing screen, connected by a curly cord to a rotary telephone, on a deep violet background.
 ---
 ## I: You Remember the Internet?
 

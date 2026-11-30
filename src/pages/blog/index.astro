@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ParallaxImage from '../../components/ParallaxImage.astro';
 import PhotoCutout from '../../components/PhotoCutout.astro';
@@ -46,12 +47,17 @@ function formatDate(d: Date) {
   {latestPost && (
     <section class="container latest-post">
       <Eyebrow text="Read my latest post" />
-      <a href={`/blog/${latestPost.slug}`} class="latest-post__card reveal">
+      <a href={`/blog/${latestPost.slug}`} class:list={['latest-post__card reveal', { 'has-cover': latestPost.data.coverImage }]}>
+        {latestPost.data.coverImage && (
+          <Image src={latestPost.data.coverImage} alt="" widths={[600, 900, 1200]} sizes="(max-width: 860px) 100vw, 40rem" class="latest-post__cover" loading="eager" />
+        )}
+        <span class="latest-post__body">
         <span class="latest-post__title">{latestPost.data.title}</span>
         {latestPost.data.description && <span class="latest-post__dek">{latestPost.data.description}</span>}
         <span class="latest-post__meta">
           <time datetime={latestPost.data.date.toISOString().slice(0, 10)}>{formatDate(latestPost.data.date)}</time>
           <span class="latest-post__arrow" aria-hidden="true">&rarr;</span>
+        </span>
         </span>
       </a>
     </section>
@@ -65,6 +71,9 @@ function formatDate(d: Date) {
             <time class="post-item__date" datetime={post.data.date.toISOString().slice(0, 10)}>{formatDate(post.data.date)}</time>
             <span class="post-item__title">{post.data.title}</span>
             {post.data.description && <span class="post-item__dek">{post.data.description}</span>}
+            {post.data.coverImage && (
+              <Image src={post.data.coverImage} alt="" widths={[400, 600, 800]} sizes="(max-width: 640px) 100vw, 11rem" class="post-item__cover" />
+            )}
           </a>
         </li>
       ))}
@@ -131,6 +140,20 @@ function formatDate(d: Date) {
   .post-item:active {
     background: rgba(var(--color-mark-rgb), 0.05);
   }
+  .latest-post__card.has-cover {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: clamp(1.25rem, 3vw, 2.25rem);
+    align-items: center;
+  }
+  .latest-post__body { display: block; }
+  :global(.latest-post__cover) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+    border: 1px solid var(--color-line);
+  }
   .latest-post__title {
     display: block;
     font-family: var(--font-display);
@@ -177,6 +200,9 @@ function formatDate(d: Date) {
   .post-item {
     display: grid;
     grid-template-columns: 11rem 1fr;
+    grid-auto-flow: column;
+    grid-template-rows: auto auto 1fr;
+    align-items: start;
     gap: 0.5rem 2rem;
     padding-block: 1.5rem;
     border-bottom: 1px solid var(--color-line);
@@ -196,8 +222,25 @@ function formatDate(d: Date) {
     font-weight: 700;
     font-size: clamp(1.2rem, 2.2vw, 1.55rem);
   }
+  .post-item__date { grid-column: 1; grid-row: 1; }
+  .post-item__title { grid-column: 2; grid-row: 2; line-height: 1.15; }
+  :global(.post-item__cover) {
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    margin-top: 0.15rem;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+    border: 1px solid var(--color-line);
+    transition: transform 0.3s var(--ease-editorial);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .post-item:hover :global(.post-item__cover) { transform: rotate(-1deg) scale(1.02); }
+  }
   .post-item__dek {
     grid-column: 2 / 3;
+    grid-row: 3;
     color: var(--color-text-soft);
     font-size: 0.95rem;
     max-width: 60ch;
@@ -207,13 +250,16 @@ function formatDate(d: Date) {
   }
 
   @media (max-width: 860px) {
+    .latest-post__card.has-cover { grid-template-columns: 1fr; }
+    .post-item { grid-template-columns: 9rem 1fr; gap: 0.5rem 1.25rem; }
     .blog-hero { grid-template-columns: 1fr; }
     .blog-hero__photo { order: -1; max-width: 20rem; margin-inline: auto; }
     :global(.hero-sticker--a) { left: -0.25rem; bottom: -0.5rem; width: 3.75rem !important; }
     :global(.hero-sticker--b) { right: -0.25rem; bottom: -0.5rem; width: 4rem !important; }
   }
   @media (max-width: 640px) {
-    .post-item { grid-template-columns: 1fr; }
-    .post-item__dek { grid-column: 1 / 2; }
+    .post-item { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; }
+    .post-item__date, .post-item__title, .post-item__dek, :global(.post-item__cover) { grid-column: 1; grid-row: auto; }
+    :global(.post-item__cover) { margin: 0.25rem 0 0.5rem; }
   }
 </style>

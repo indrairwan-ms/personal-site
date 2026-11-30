@@ -5,8 +5,7 @@ description: >-
   How do we keep caring about the world without burning out on the feed?
 coverImage: ./the-weight-of-the-feed/coverImage.png
 coverImageAlt: >-
-  Two hands holding a glowing phone at night, surrounded by floating message and
-  chat-bubble icons, with the title "The Weight of the Feed" and indrairwan.com.
+  Hand-drawn illustration of a figure kneeling on the ground, bowed under a tall, toppling stack of glowing phones balanced on their back.
 ---
 ![A crowd of people in plain white T-shirts, each looking down at a phone in their hands, absorbed and disconnected from one another.](./the-weight-of-the-feed/Untitled-design-5.png)
 
