@@ -4,6 +4,7 @@ import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Eyebrow from '../../components/Eyebrow.astro';
 import PhotoSticker from '../../components/PhotoSticker.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 import WordScribble from '../../components/WordScribble.astro';
 import stickerBus from '../../assets/photos/sticker-bus.jpg';
 
@@ -70,6 +71,8 @@ function formatDate(d: Date) {
     <div class="post__body reveal">
       <Content />
     </div>
+
+    <ShareButtons url={postUrl} title={post.data.title} slug={post.slug} />
 
     <footer class="post__footer reveal">
       <a href="/blog/" class="btn">&larr; Back to all posts</a>
@@ -187,7 +190,7 @@ function formatDate(d: Date) {
     margin-bottom: 2em;
   }
   .post__footer {
-    margin-top: 3.5rem;
+    margin-top: 1.5rem;
     padding-top: 2rem;
     border-top: 1px solid var(--color-line);
   }
