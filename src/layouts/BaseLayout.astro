@@ -78,12 +78,18 @@ const personSchema = {
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/png" href="/favicon.png" />
 
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-9TF69RW15J"></script>
+    <!-- Google Analytics: only on the live site, so Vercel previews and local dev aren't counted. -->
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-9TF69RW15J');
+      if (location.hostname === 'www.indrairwan.com') {
+        var ga = document.createElement('script');
+        ga.async = true;
+        ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-9TF69RW15J';
+        document.head.appendChild(ga);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', 'G-9TF69RW15J');
+      }
     </script>
 
     <meta property="og:type" content={type} />
