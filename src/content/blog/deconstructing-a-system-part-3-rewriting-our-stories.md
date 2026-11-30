@@ -1,5 +1,6 @@
 ---
 title: 'Deconstructing A System (Part 3): Rewriting Our Stories'
+searchTitle: "Hyper-Individualism vs Interdependence"
 date: 2026-04-10
 description: >-
   How to reclaim your identity from the marketplace and move from isolation to interdependence, without losing your autonomy.

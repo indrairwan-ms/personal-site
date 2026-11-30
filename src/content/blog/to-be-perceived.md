@@ -1,5 +1,6 @@
 ---
 title: "To Be Perceived"
+searchTitle: "Fear of Being Perceived and the Model Malay Myth"
 date: "2023-06-30"
 description: "From skipping picture day to chasing the myth of the Model Malay, on learning to be seen on my own terms."
 coverImage: ./to-be-perceived/coverImage.png

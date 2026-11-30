@@ -1,5 +1,6 @@
 ---
 title: 'Deconstructing A System (Part 2: The Capitalism Cataclysm)'
+searchTitle: "Capitalism and Loneliness: Why We Buy to Belong"
 date: 2026-01-12
 description: >-
   How capitalism turns our need for connection into a never-ending shopping cart, from the Enclosure Acts to the personal brand.

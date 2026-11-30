@@ -1,5 +1,6 @@
 ---
 title: "Am I A Writer?"
+searchTitle: "Writers' Silence on Gaza: Am I a Writer?"
 date: "2023-11-07"
 description: "No, this is not a post about my ongoing case of imposter syndrome. Just me trying to figure out my role in the world right now."
 coverImage: ./am-i-a-writer/coverImage.png

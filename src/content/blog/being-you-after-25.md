@@ -1,5 +1,6 @@
 ---
 title: "Growth After Adulthood"
+searchTitle: "Why We Stop Growing After 25 (and How Not To)"
 date: "2023-06-30"
 description: "Why some of us stop questioning our beliefs once we feel grown up, and how to keep growing anyway."
 coverImage: ./being-you-after-25/coverImage.png

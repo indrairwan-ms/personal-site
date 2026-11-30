@@ -1,5 +1,6 @@
 ---
 title: "Two Years Of Suffering (And Counting)"
+searchTitle: "Two Years of Gaza: Beyond Performative Activism"
 date: "2025-10-09"
 description: "Faint not nor grieve, for you will overcome them if you are indeed believers."
 coverImage: ./two-years-of-suffering/coverImage.png

@@ -1,5 +1,6 @@
 ---
 title: A Non-Review Review Of Barbie
+searchTitle: "Barbie Movie Meaning: Purpose, Personhood and Ken"
 date: 2023-09-12
 description: How a fun movie can be deceptively philosophical.
 coverImage: ./a-non-review-review-of-barbie/coverImage.png

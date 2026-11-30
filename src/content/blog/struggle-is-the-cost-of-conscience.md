@@ -1,5 +1,6 @@
 ---
 title: Struggle Is the Cost of Conscience
+searchTitle: "Najib's House Arrest and Staying in the Fight"
 date: 2026-11-30
 description: On staying in the fight for accountability when the system keeps winning.
 coverImage: ./struggle-is-the-cost-of-conscience/coverImage.png

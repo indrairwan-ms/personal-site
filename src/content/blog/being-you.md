@@ -1,5 +1,6 @@
 ---
 title: "Being You"
+searchTitle: "How to Be Yourself When You Don't Know Who You Are"
 date: "2023-06-30"
 description: "“Be yourself” is easy advice. But how do you do it when you’re not even sure who you are?"
 coverImage: ./being-you/coverImage.png

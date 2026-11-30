@@ -1,5 +1,6 @@
 ---
 title: The Internet I Miss
+searchTitle: "The Old Internet: Why It Isn't Fun Anymore"
 date: 2026-11-06
 description: >-
   What made the Internet such a magical place, and how that cyberspace is no

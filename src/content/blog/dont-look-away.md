@@ -1,5 +1,6 @@
 ---
 title: "Don't Look Away"
+searchTitle: "Palestine: Why We Must Not Look Away"
 date: "2023-10-19"
 description: "When they want you to turn a blind eye, keep your eyes wide open."
 coverImage: ./dont-look-away/coverImage.png

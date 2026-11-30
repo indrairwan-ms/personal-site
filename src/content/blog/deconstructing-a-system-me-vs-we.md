@@ -1,5 +1,6 @@
 ---
 title: 'Deconstructing A System (Part 1: Me Vs We)'
+searchTitle: "Why Empires Fall: Asabiyyah and Individualism"
 date: 2026-01-02
 description: >-
   Empires don't just collapse from outside pressure; they hollow out from within. Why reclaiming the collective is our only way forward.

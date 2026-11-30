@@ -1,5 +1,6 @@
 ---
 title: The Weight of The Feed
+searchTitle: "Doomscrolling, Compassion Fatigue and Burnout"
 date: 2026-09-20
 description: >-
   How do we keep caring about the world without burning out on the feed?
