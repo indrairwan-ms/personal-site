@@ -183,4 +183,13 @@ import stickerOptical from '../assets/photos/sticker-optical.jpg';
     .about-hero__photo :global(.parallax__img) { object-position: 50% 30%; }
     :global(.caret-mark) { margin-block: 1.25rem 1rem; }
   }
+
+  /* Desktop: keep the portrait from filling the first screen. Its height follows
+     the window height, so the next section starts on the first screen even on a
+     1366x768 laptop. */
+  @media (min-width: 861px) {
+    .about-hero { padding-block-start: clamp(1.5rem, 3vw, 2.5rem); }
+    .about-hero__photo { justify-self: end; width: min(100%, calc((100svh - 21rem) * 0.8)); min-width: 15rem; }
+    :global(.caret-mark) { margin-block: clamp(1.25rem, 2.5vw, 2rem); }
+  }
 </style>
