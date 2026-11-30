@@ -1,0 +1,5 @@
+---
+// Old Squarespace service pages (e.g. /service/project-three-…) still appear in Google. Send them to Services.
+export const prerender = false;
+return Astro.redirect('/services/', 301);
+---
