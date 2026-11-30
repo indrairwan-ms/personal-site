@@ -10,7 +10,7 @@ coverImageAlt: >-
 ---
 ## I: The Architecture Of Isolation
 
-Why does the system we live in push us towards [hyper-individualism](/blog/deconstructing-a-system-me-vs-we)? It is because the system itself is inherently fragile. It is built on principles fundamentally incompatible with a natural way of life. To survive, the system must convince us that we need it more than it needs us. A true community stands in the way of that dependency.
+Why does the system we live in push us towards [hyper-individualism](/blog/deconstructing-a-system-me-vs-we/)? It is because the system itself is inherently fragile. It is built on principles fundamentally incompatible with a natural way of life. To survive, the system must convince us that we need it more than it needs us. A true community stands in the way of that dependency.
 
 So, the system began to market our individuality back to us as our most precious asset. To protect this individuality, we were told we could rely only on the marketplace for our emotional and physical survival.
 
@@ -74,4 +74,4 @@ The best part? We keep getting convinced that capitalism will eventually work. W
 
 I've seen it many times before. People who spend thousands on bags to fix their identity crisis. People who flaunt fat cheques while managing chronic burnouts. People who travel from country to country to find themselves, only to find mounting credit card debt. It's not their fault. They're looking to solve real problems: anxiety, stress, insecurity. In the current structure we operate in, capitalism can deceptively feel like the only solution. So, what's the alternative?
 
-That's what we'll talk about in [Part 3](/blog/deconstructing-a-system-part-3-rewriting-our-stories).
+That's what we'll talk about in [Part 3](/blog/deconstructing-a-system-part-3-rewriting-our-stories/).

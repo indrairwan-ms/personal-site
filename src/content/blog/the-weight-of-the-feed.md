@@ -85,7 +85,7 @@ When exhaustion takes over, some of us simply give up. And you know what? Surren
 
 ## V: A Way Forward
 
-I wrote [another post similar to this](/blog/two-years-of-suffering) about a year ago. To be honest, the post back then was laced with outrage at the lack of other people’s outrage. While I’d like to say I have outgrown that sentiment, I have to admit there is still a tinge of bitterness.&nbsp;
+I wrote [another post similar to this](/blog/two-years-of-suffering/) about a year ago. To be honest, the post back then was laced with outrage at the lack of other people’s outrage. While I’d like to say I have outgrown that sentiment, I have to admit there is still a tinge of bitterness.&nbsp;
 
 What’s changed is that I have come to accept that anger is not the only yardstick for caring. Some people are privately grieving. Some are financially or physically constrained. They might even be doing the work of resistance away from phone screens.&nbsp;
 
@@ -99,7 +99,7 @@ There is only so much of ourselves to go around, and there are always more and m
 
 Caring sustainably means grounding ourselves first. That might look like taking a few slow breaths before opening an app, or putting the phone down. It can be in the form of a prayer, journaling, or a long walk. Whatever form it takes, the point is to remind ourselves that we’re still here and still able to act. That we can't help anyone if we're drowning.
 
-Once we've found our footing, it gets easier to see that the feed doesn't have to run us. We can follow fewer, better sources, and mute those that leave us perpetually spiralling. We [don’t look away](/blog/dont-look-away), but we choose how we look.
+Once we've found our footing, it gets easier to see that the feed doesn't have to run us. We can follow fewer, better sources, and mute those that leave us perpetually spiralling. We [don’t look away](/blog/dont-look-away/), but we choose how we look.
 
 We must also accept that no one can carry every tragedy at once. Instead, we can pick one or two causes to focus on. Learn the history, listen to the people on the ground, and keep showing up.&nbsp;
 

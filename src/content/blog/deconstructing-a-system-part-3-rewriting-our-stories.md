@@ -10,7 +10,7 @@ coverImageAlt: >-
 ---
 ## I: Individuality Is Not The Problem
 
-When I started this three-part series (read [Part 1](/blog/deconstructing-a-system-me-vs-we) and [Part 2](/blog/deconstructing-a-system-part-2-the-capitalism-cataclysm)), I knew that the posts could make it seem like I'm advocating against individuality. To make it clear: no, I do not think the problem lies in being our own person and pursuing our individual happiness.
+When I started this three-part series (read [Part 1](/blog/deconstructing-a-system-me-vs-we/) and [Part 2](/blog/deconstructing-a-system-part-2-the-capitalism-cataclysm/)), I knew that the posts could make it seem like I'm advocating against individuality. To make it clear: no, I do not think the problem lies in being our own person and pursuing our individual happiness.
 
 The truth is, many of us leaned into individuality because older systems failed us. Communities could be rigid. Families could be suffocating. Traditions didn't always make space for diversity. Power within groups went unchecked with little to no accountability, and conflict was avoided — in the name of maintaining harmony — rather than confronted.
 

@@ -10,7 +10,7 @@ coverImageAlt: >-
 
 ## I
 
-When did you finally feel like a full grown-up? What was the age when you felt you had everything figured out? Maybe it was around 25, maybe sooner, perhaps later. But around that age, you begin to get a better grasp of [yourself](/blog/being-you). By 30, most people perceive themselves as mature. We become more stable, more agreeable and less confrontational. This is also the age when we become less inclined to challenge our own thinking, relying mostly on our own lived experiences instead of considering new information.
+When did you finally feel like a full grown-up? What was the age when you felt you had everything figured out? Maybe it was around 25, maybe sooner, perhaps later. But around that age, you begin to get a better grasp of [yourself](/blog/being-you/). By 30, most people perceive themselves as mature. We become more stable, more agreeable and less confrontational. This is also the age when we become less inclined to challenge our own thinking, relying mostly on our own lived experiences instead of considering new information.
 
 ## II
 

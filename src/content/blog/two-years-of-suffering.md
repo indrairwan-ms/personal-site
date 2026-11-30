@@ -10,7 +10,7 @@ coverImageAlt: >-
 
 ## I
 
-It's been almost two years since I [last wrote anything here](/blog/am-i-a-writer). There are a lot of things on my mind, but in the face of a genocide, not much is worth talking about. Maybe it's a trauma response, or it's the numbness of not being able to make a difference, but I just stopped writing. Two years. The genocide continues, the world feels like it is on the brink of collapsing, and the feeling of helplessness has grown even more.
+It's been almost two years since I [last wrote anything here](/blog/am-i-a-writer/). There are a lot of things on my mind, but in the face of a genocide, not much is worth talking about. Maybe it's a trauma response, or it's the numbness of not being able to make a difference, but I just stopped writing. Two years. The genocide continues, the world feels like it is on the brink of collapsing, and the feeling of helplessness has grown even more.
 
 Yet. I don't want to go gently into that good night.
 

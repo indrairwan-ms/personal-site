@@ -1,13 +1,13 @@
 ---
 const navItems = [
-  { href: '/about', label: 'About' },
-  { href: '/services', label: 'Services' },
-  { href: '/blog', label: 'Blog' },
-  { href: '/podcast', label: 'Podcast' },
-  { href: '/courses', label: 'Courses' },
-  { href: '/contact', label: 'Contact' },
+  { href: '/about/', label: 'About' },
+  { href: '/services/', label: 'Services' },
+  { href: '/blog/', label: 'Blog' },
+  { href: '/podcast/', label: 'Podcast' },
+  { href: '/courses/', label: 'Courses' },
+  { href: '/contact/', label: 'Contact' },
 ];
-const path = Astro.url.pathname;
+const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 ---
 <header class="site-header">
   <div class="container site-header__row">
