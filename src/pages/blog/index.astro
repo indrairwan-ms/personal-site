@@ -47,7 +47,7 @@ function formatDate(d: Date) {
   {latestPost && (
     <section class="container latest-post">
       <Eyebrow text="Read my latest post" />
-      <a href={`/blog/${latestPost.slug}`} class:list={['latest-post__card reveal', { 'has-cover': latestPost.data.coverImage }]}>
+      <a href={`/blog/${latestPost.slug}/`} class:list={['latest-post__card reveal', { 'has-cover': latestPost.data.coverImage }]}>
         {latestPost.data.coverImage && (
           <Image src={latestPost.data.coverImage} alt="" widths={[600, 900, 1200]} sizes="(max-width: 860px) 100vw, 40rem" class="latest-post__cover" loading="eager" />
         )}
@@ -67,7 +67,7 @@ function formatDate(d: Date) {
     <ol class="post-list">
       {olderPosts.map((post) => (
         <li class="reveal">
-          <a href={`/blog/${post.slug}`} class="post-item">
+          <a href={`/blog/${post.slug}/`} class="post-item">
             <time class="post-item__date" datetime={post.data.date.toISOString().slice(0, 10)}>{formatDate(post.data.date)}</time>
             <span class="post-item__title">{post.data.title}</span>
             {post.data.description && <span class="post-item__dek">{post.data.description}</span>}

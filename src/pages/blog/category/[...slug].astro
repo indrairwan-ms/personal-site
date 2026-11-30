@@ -1,0 +1,5 @@
+---
+// Old Squarespace blog tag/category pages still appear in Google. Send them to the blog index.
+export const prerender = false;
+return Astro.redirect('/blog/', 301);
+---

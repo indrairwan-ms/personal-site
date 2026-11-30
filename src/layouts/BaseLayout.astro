@@ -37,7 +37,9 @@ const {
 
 const pageTitle = `${title} — I Am Indra`;
 const documentTitle = searchTitle?.trim() ? `${searchTitle.trim()} — I Am Indra` : pageTitle;
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site).toString();
+// Pages answer with and without a trailing slash; always point Google at the slash version.
+const canonicalPath = Astro.url.pathname.endsWith('/') || /\.[a-z0-9]+$/i.test(Astro.url.pathname) ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const canonicalUrl = new URL(canonicalPath, Astro.site).toString();
 const resolvedOgImage = await getImage({ src: image, width: 1200, height: 630, fit: 'cover' });
 const ogImageUrl = new URL(resolvedOgImage.src, Astro.site).toString();
 
