@@ -191,9 +191,11 @@ const categories = [
     text-decoration: none;
     border-bottom: 1px solid var(--color-line);
   }
-  .contact__details a:hover {
-    color: var(--color-mark);
-    border-bottom-color: var(--color-mark);
+  @media (hover: hover) and (pointer: fine) {
+    .contact__details a:hover {
+      color: var(--color-mark);
+      border-bottom-color: var(--color-mark);
+    }
   }
 
   .category-picker {
@@ -216,8 +218,10 @@ const categories = [
     cursor: pointer;
     transition: border-color 0.2s var(--ease-editorial), background 0.2s var(--ease-editorial), color 0.2s var(--ease-editorial);
   }
-  .category-btn:hover {
-    border-color: var(--color-mark);
+  @media (hover: hover) and (pointer: fine) {
+    .category-btn:hover {
+      border-color: var(--color-mark);
+    }
   }
   .category-btn.is-selected {
     border-color: var(--color-mark);

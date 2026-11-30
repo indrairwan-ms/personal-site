@@ -49,8 +49,10 @@ const {
     transform: rotate(var(--rotate));
     transition: transform 0.35s var(--ease-editorial);
   }
-  .photo-sticker:hover {
-    transform: rotate(0deg) scale(1.04);
+  @media (hover: hover) and (pointer: fine) {
+    .photo-sticker:hover {
+      transform: rotate(0deg) scale(1.04);
+    }
   }
   .photo-sticker__frame {
     overflow: hidden;

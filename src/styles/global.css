@@ -204,9 +204,11 @@ p:last-child { margin-bottom: 0; }
 @media (max-width: 1100px) {
   .sticker-layer { display: none; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .sticker-layer .photo-sticker:hover {
-    transform: rotate(var(--rotate)) !important;
+@media (hover: hover) and (pointer: fine) {
+  @media (prefers-reduced-motion: reduce) {
+    .sticker-layer .photo-sticker:hover {
+      transform: rotate(var(--rotate)) !important;
+    }
   }
 }
 
@@ -229,18 +231,49 @@ p:last-child { margin-bottom: 0; }
   cursor: pointer;
   transition: background 0.2s var(--ease-editorial), color 0.2s var(--ease-editorial), border-color 0.2s var(--ease-editorial);
 }
-.btn:hover {
-  background: var(--color-text);
-  color: var(--color-base);
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    background: var(--color-text);
+    color: var(--color-base);
+  }
 }
 .btn-primary {
   border-color: var(--color-mark);
   background: var(--color-mark);
   color: var(--color-base);
 }
-.btn-primary:hover {
-  background: var(--color-text);
-  border-color: var(--color-text);
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover {
+    background: var(--color-text);
+    border-color: var(--color-text);
+  }
+}
+
+/* Press feedback (all input types) */
+.btn,
+.nav-toggle,
+.category-btn {
+  -webkit-tap-highlight-color: transparent;
+}
+.btn:active,
+.nav-toggle:active,
+.category-btn:active {
+  transform: scale(0.97);
+  transition: transform 100ms ease-out;
+}
+.btn:focus-visible,
+.nav-toggle:focus-visible,
+.category-btn:focus-visible {
+  outline: 2px solid var(--color-mark);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn:active,
+  .nav-toggle:active,
+  .category-btn:active {
+    transform: none;
+    opacity: 0.7;
+  }
 }
 
 /* ---------------------------------------------------------------

@@ -107,9 +107,17 @@ const path = Astro.url.pathname;
     transform-origin: left;
     transition: transform 0.25s var(--ease-editorial);
   }
-  .site-nav a:hover::after,
   .site-nav a[aria-current='page']::after {
     transform: scaleX(1);
+  }
+  .site-nav a,
+  .nav-toggle {
+    -webkit-tap-highlight-color: transparent;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .site-nav a:hover::after {
+      transform: scaleX(1);
+    }
   }
 
   @media (max-width: 900px) {
