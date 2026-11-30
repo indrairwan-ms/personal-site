@@ -205,4 +205,14 @@ const entries = [
       grid-column: 2 / 3;
     }
   }
+
+  /* Phones: words first, photo as a short strip below, so visitors see what the
+     page is about (and the start of the content) before a portrait. */
+  @media (max-width: 640px) {
+    .hero { gap: 1.5rem; padding-bottom: 0.5rem; }
+    .hero__photo { order: 0; max-width: none; margin-inline: 0; }
+    .hero__photo :global(.parallax) { aspect-ratio: 3 / 1 !important; }
+    .hero__photo :global(.parallax__img) { object-position: 50% 30%; }
+    :global(.caret-mark) { margin-block: 1.25rem 1rem; }
+  }
 </style>

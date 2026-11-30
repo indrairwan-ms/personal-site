@@ -110,4 +110,14 @@ import stickerNeonface from '../assets/photos/sticker-neonface.jpg';
     :global(.hero-sticker--a) { right: -0.25rem; top: -0.5rem; width: 3.75rem !important; }
     :global(.hero-sticker--b) { right: -0.25rem; bottom: -0.5rem; width: 3.25rem !important; }
   }
+
+  /* Phones: words first, photo as a short strip below, so visitors see what the
+     page is about (and the start of the content) before a portrait. */
+  @media (max-width: 640px) {
+    .podcast-hero { gap: 1.5rem; padding-bottom: 0.5rem; }
+    .podcast-hero__photo { order: 0; max-width: none; margin-inline: 0; }
+    .podcast-hero__photo :global(.parallax) { aspect-ratio: 3 / 1 !important; }
+    .podcast-hero__photo :global(.parallax__img) { object-position: 50% 30%; }
+    :global(.caret-mark) { margin-block: 1.25rem 1rem; }
+  }
 </style>

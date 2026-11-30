@@ -298,6 +298,16 @@ const categories = [
   @media (max-width: 480px) {
     .category-picker { grid-template-columns: 1fr; }
   }
+
+  /* Phones: words first, photo as a short strip below, so visitors see what the
+     page is about (and the start of the content) before a portrait. */
+  @media (max-width: 640px) {
+    .contact-hero { gap: 1.5rem; padding-bottom: 0.5rem; }
+    .contact-hero__photo { order: 0; max-width: none; margin-inline: 0; }
+    .contact-hero__photo :global(.parallax) { aspect-ratio: 3 / 1 !important; }
+    .contact-hero__photo :global(.parallax__img) { object-position: 50% 30%; }
+    :global(.caret-mark) { margin-block: 1.25rem 1rem; }
+  }
 </style>
 
 <script>
