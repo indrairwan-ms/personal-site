@@ -77,12 +77,36 @@ const links = [
 
 <style>
   .share {
-    margin-top: 3.5rem;
-    padding-top: 1.75rem;
-    border-top: 1px solid var(--color-line);
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.09 0 0 0 0 0.08 0 0 0 0 0.07 0 0 0 0.32 -0.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    --fibres: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='700'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.09' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 -0.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+    position: relative;
+    margin: 3.5rem 0 0;
+    padding: 1.6rem 1.6rem 1.1rem;
+    background-color: var(--color-highlight);
+    background-image: var(--grain), var(--fibres);
+    background-size: 220px 220px, 1600px 700px;
+    background-repeat: repeat, no-repeat;
+    border-radius: 3px;
+    transform: rotate(-0.6deg);
+    box-shadow:
+      0 1px 0 rgba(22, 20, 18, 0.08),
+      0 10px 24px -12px rgba(22, 20, 18, 0.35);
+  }
+  /* A paperclip holding the card on. */
+  .share::before {
+    content: '';
+    position: absolute;
+    top: -2.3rem;
+    left: 1.6rem;
+    width: 1.4rem;
+    height: 3.7rem;
+    transform: rotate(9deg);
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 70'%3E%3Cpath d='M10 20 V50 a3.6 3.6 0 0 0 7.2 0 V11 a6.3 6.3 0 0 0 -12.6 0 V54 a8.8 8.8 0 0 0 17.6 0 V22' fill='none' stroke='%23161412' stroke-opacity='.18' stroke-width='2.6' stroke-linecap='round' transform='translate(1.2 1.4)'/%3E%3Cpath d='M10 20 V50 a3.6 3.6 0 0 0 7.2 0 V11 a6.3 6.3 0 0 0 -12.6 0 V54 a8.8 8.8 0 0 0 17.6 0 V22' fill='none' stroke='%23767c84' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M10 20 V50 a3.6 3.6 0 0 0 7.2 0 V11 a6.3 6.3 0 0 0 -12.6 0 V54 a8.8 8.8 0 0 0 17.6 0 V22' fill='none' stroke='%23d9dde2' stroke-width='.8' stroke-linecap='round' transform='translate(-.5 -.4)'/%3E%3C/svg%3E") center / contain no-repeat;
+    pointer-events: none;
   }
   .share__label {
     font-family: var(--font-accent);
+    font-weight: 400;
     text-transform: uppercase;
     letter-spacing: 0.06em;
     font-size: 0.78rem;
@@ -115,7 +139,7 @@ const links = [
     border: 0;
     padding: 0.35rem 0;
     cursor: pointer;
-    border-bottom: 1px solid var(--color-line);
+    border-bottom: 1px solid rgba(22, 20, 18, 0.35);
     -webkit-tap-highlight-color: transparent;
   }
   @media (hover: hover) and (pointer: fine) {
@@ -128,10 +152,10 @@ const links = [
   .share__list a:active,
   .share__copy:active { color: var(--color-mark); }
   .share__note {
-    margin: 0.75rem 0 0;
+    margin: 0.6rem 0 0;
     min-height: 1.2em;
     font-size: 0.85rem;
-    color: var(--color-text-soft);
+    color: var(--color-text);
   }
   /* On phones with a native share sheet, the big Share button does the work;
      keep the individual links smaller underneath. */
