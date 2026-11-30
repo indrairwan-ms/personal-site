@@ -17,6 +17,8 @@ import defaultOgImage from '../assets/photos/hero-stairwell.jpg';
 
 interface Props {
   title: string;
+  /** Optional search-engine title for the <title> tag only; shares keep `title`. */
+  searchTitle?: string;
   description?: string;
   image?: ImageMetadata;
   imageAlt?: string;
@@ -25,6 +27,7 @@ interface Props {
 }
 const {
   title,
+  searchTitle,
   description = 'Indra Irwan — creative strategist and copywriter. Clarity with a little heart.',
   image = defaultOgImage,
   imageAlt,
@@ -33,6 +36,7 @@ const {
 } = Astro.props;
 
 const pageTitle = `${title} — I Am Indra`;
+const documentTitle = searchTitle?.trim() ? `${searchTitle.trim()} — I Am Indra` : pageTitle;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const resolvedOgImage = await getImage({ src: image, width: 1200, height: 630, fit: 'cover' });
 const ogImageUrl = new URL(resolvedOgImage.src, Astro.site).toString();
@@ -67,7 +71,7 @@ const personSchema = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{pageTitle}</title>
+    <title>{documentTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/png" href="/favicon.png" />

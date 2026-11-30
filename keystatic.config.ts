@@ -31,6 +31,11 @@ export default config({
         title: fields.slug({ name: { label: 'Title' } }),
         date: fields.date({ label: 'Date' }),
         description: fields.text({ label: 'Description', multiline: true }),
+        searchTitle: fields.text({
+          label: 'Search Title (optional)',
+          description:
+            'Only for Google and the browser tab. Use plain words people actually search (e.g. "Najib house arrest and staying in the fight"). Leave empty to use the post title. Link previews on WhatsApp, LinkedIn, etc. keep the post title.',
+        }),
         coverImage: fields.image({
           label: 'Cover Image',
           description:
