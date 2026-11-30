@@ -3,6 +3,9 @@ title: 'Deconstructing A System (Part 1: Me Vs We)'
 date: 2026-01-02
 description: >-
   Empires don't just collapse from outside pressure; they hollow out from within. Why reclaiming the collective is our only way forward.
+coverImage: ./deconstructing-a-system-me-vs-we/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of a crumbling stone column, with a ring of small glowing figures holding hands around its base.
 ---
 ## I: Why Do Empires Collapse
 

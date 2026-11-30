@@ -2,6 +2,9 @@
 title: "Growth After Adulthood"
 date: "2023-06-30"
 description: "Why some of us stop questioning our beliefs once we feel grown up, and how to keep growing anyway."
+coverImage: ./being-you-after-25/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of a leafy plant whose roots have cracked open its clay pot, on a deep green background.
 ---
 
 ## I

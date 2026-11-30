@@ -2,6 +2,9 @@
 title: "To Be Perceived"
 date: "2023-06-30"
 description: "From skipping picture day to chasing the myth of the Model Malay, on learning to be seen on my own terms."
+coverImage: ./to-be-perceived/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of a yearbook page of purple silhouette portraits, with one frame left empty and softly glowing.
 ---
 
 ## I

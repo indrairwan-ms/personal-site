@@ -2,6 +2,9 @@
 title: A Non-Review Review Of Barbie
 date: 2023-09-12
 description: How a fun movie can be deceptively philosophical.
+coverImage: ./a-non-review-review-of-barbie/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of an empty pink doll box, with a trail of glowing footprints walking away from it across a pink floor.
 ---
 ## I
 

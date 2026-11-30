@@ -2,6 +2,9 @@
 title: "Two Years Of Suffering (And Counting)"
 date: "2025-10-09"
 description: "Faint not nor grieve, for you will overcome them if you are indeed believers."
+coverImage: ./two-years-of-suffering/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of a candle burnt low but still lit, beside a worn spiral notebook on a dark red table.
 ---
 
 ## I

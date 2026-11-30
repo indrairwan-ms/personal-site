@@ -3,6 +3,9 @@ title: 'Deconstructing A System (Part 2: The Capitalism Cataclysm)'
 date: 2026-01-12
 description: >-
   How capitalism turns our need for connection into a never-ending shopping cart, from the Enclosure Acts to the personal brand.
+coverImage: ./deconstructing-a-system-part-2-the-capitalism-cataclysm/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of a shopping cart piled with tiny houses and people, on an ochre background.
 ---
 ## I: The Architecture Of Isolation
 

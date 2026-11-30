@@ -2,6 +2,9 @@
 title: "Don't Look Away"
 date: "2023-10-19"
 description: "When they want you to turn a blind eye, keep your eyes wide open."
+coverImage: ./dont-look-away/coverImage.png
+coverImageAlt: >-
+  Hand-drawn close-up of an open eye, with a small olive branch reflected in its iris.
 ---
 
 ## I

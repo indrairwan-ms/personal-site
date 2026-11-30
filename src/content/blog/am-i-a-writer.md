@@ -2,6 +2,9 @@
 title: "Am I A Writer?"
 date: "2023-11-07"
 description: "No, this is not a post about my ongoing case of imposter syndrome. Just me trying to figure out my role in the world right now."
+coverImage: ./am-i-a-writer/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of a typewriter on a deep blue background, with a blank page and its ribbon curling up into a question mark.
 ---
 
 I think I've talked about this before. I never aspired to be a writer. It just happened that way. Opportunities came my way, and I have just been following the path that destiny has laid out for me.

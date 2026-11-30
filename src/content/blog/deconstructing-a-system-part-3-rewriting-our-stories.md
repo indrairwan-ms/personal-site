@@ -3,6 +3,9 @@ title: 'Deconstructing A System (Part 3): Rewriting Our Stories'
 date: 2026-04-10
 description: >-
   How to reclaim your identity from the marketplace and move from isolation to interdependence, without losing your autonomy.
+coverImage: ./deconstructing-a-system-part-3-rewriting-our-stories/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of glowing figures holding hands in a circle as they rise out of an open book.
 ---
 ## I: Individuality Is Not The Problem
 

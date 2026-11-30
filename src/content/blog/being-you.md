@@ -2,6 +2,9 @@
 title: "Being You"
 date: "2023-06-30"
 description: "“Be yourself” is easy advice. But how do you do it when you’re not even sure who you are?"
+coverImage: ./being-you/coverImage.png
+coverImageAlt: >-
+  Hand-drawn illustration of a pale, faceless figure lifting a mask away from their face, with a row of discarded masks beside them on a teal background.
 ---
 
 ## I
