@@ -257,7 +257,16 @@ function formatDate(d: Date) {
     :global(.hero-sticker--a) { left: -0.25rem; bottom: -0.5rem; width: 3.75rem !important; }
     :global(.hero-sticker--b) { right: -0.25rem; bottom: -0.5rem; width: 4rem !important; }
   }
+  /* Phones: keep the heading first and turn the photo into a short strip, so the
+     latest post shows up on the first screen instead of two screens down. */
   @media (max-width: 640px) {
+    .blog-hero { gap: 1.5rem; padding-bottom: 0.5rem; }
+    .blog-hero__photo { order: 0; max-width: none; margin-inline: 0; }
+    .blog-hero__photo :global(.parallax) { aspect-ratio: 3 / 1 !important; }
+    :global(.caret-mark) { margin-block: 1.25rem 1rem; }
+    .blog-hero__photo :global(.parallax__img) { object-position: 50% 30%; }
+    :global(.hero-sticker--a) { width: 3rem !important; }
+    :global(.hero-sticker--b) { width: 3.25rem !important; }
     .post-item { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; }
     .post-item__date, .post-item__title, .post-item__dek, :global(.post-item__cover) { grid-column: 1; grid-row: auto; }
     :global(.post-item__cover) { margin: 0.25rem 0 0.5rem; }

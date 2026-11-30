@@ -20,6 +20,11 @@ const postDates = Object.fromEntries(
 export default defineConfig({
   site: 'https://www.indrairwan.com',
   compressHTML: true,
+  // Old Squarespace pages that still bring in visitors.
+  redirects: {
+    '/aboutme': { status: 301, destination: '/about/' },
+    '/cart': { status: 301, destination: '/' },
+  },
   adapter: vercel(),
   integrations: [
     react(),
