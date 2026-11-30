@@ -357,6 +357,7 @@ const categories = [
 
     const subject = encodeURIComponent(`${category} — brief from ${name}`);
     const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    (window as any).gtag?.('event', 'contact_form_submit', { topic: category });
     window.location.href = `mailto:indrairwan.ms@gmail.com?subject=${subject}&body=${body}`;
 
     if (note) note.textContent = 'Opening your email client — send it from there.';

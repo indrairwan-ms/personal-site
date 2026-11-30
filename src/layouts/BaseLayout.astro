@@ -78,9 +78,17 @@ const personSchema = {
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/png" href="/favicon.png" />
 
-    <!-- Google Analytics: only on the live site, so Vercel previews and local dev aren't counted. -->
+    <!-- Google Analytics: only on the live site, so Vercel previews and local dev aren't counted.
+         Visit any page with ?notrack=1 once on your own devices to stop counting yourself (?track=1 undoes it). -->
     <script is:inline>
-      if (location.hostname === 'www.indrairwan.com') {
+      try {
+        var q = new URLSearchParams(location.search);
+        if (q.get('notrack') === '1') localStorage.setItem('ga-optout', '1');
+        if (q.get('track') === '1') localStorage.removeItem('ga-optout');
+      } catch (e) {}
+      var gaOptOut = false;
+      try { gaOptOut = localStorage.getItem('ga-optout') === '1'; } catch (e) {}
+      if (location.hostname === 'www.indrairwan.com' && !gaOptOut) {
         var ga = document.createElement('script');
         ga.async = true;
         ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-9TF69RW15J';
@@ -89,6 +97,20 @@ const personSchema = {
         window.gtag = function () { dataLayer.push(arguments); };
         gtag('js', new Date());
         gtag('config', 'G-9TF69RW15J');
+
+        // Key actions: email, phone, podcast and social clicks.
+        document.addEventListener('click', function (ev) {
+          var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+          if (!a) return;
+          var href = a.getAttribute('href') || '';
+          if (href.indexOf('mailto:') === 0) gtag('event', 'email_click', { link_location: location.pathname });
+          else if (href.indexOf('tel:') === 0) gtag('event', 'phone_click', { link_location: location.pathname });
+          else if (href.indexOf('open.spotify.com') !== -1) gtag('event', 'podcast_click', { link_location: location.pathname });
+          else {
+            var m = href.match(/(linkedin|facebook|instagram|tiktok|threads|substack)\.com/);
+            if (m) gtag('event', 'social_click', { platform: m[1], link_location: location.pathname });
+          }
+        });
       }
     </script>
 
