@@ -146,6 +146,15 @@ const entries = [
     border-bottom: 1px solid var(--color-line);
     text-decoration: none;
     color: var(--color-text);
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 100ms ease-out, background-color 100ms ease-out;
+  }
+  .index-item:active {
+    transform: scale(0.99);
+    background-color: rgba(var(--color-mark-rgb), 0.05);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .index-item:active { transform: none; }
   }
   .index-item__n {
     display: inline-flex;
@@ -174,11 +183,13 @@ const entries = [
     transform: translateX(0);
     transition: transform 0.25s var(--ease-editorial);
   }
-  .index-item:hover .index-item__arrow {
-    transform: translateX(6px);
-  }
-  .index-item:hover .index-item__label {
-    color: var(--color-mark);
+  @media (hover: hover) and (pointer: fine) {
+    .index-item:hover .index-item__arrow {
+      transform: translateX(6px);
+    }
+    .index-item:hover .index-item__label {
+      color: var(--color-mark);
+    }
   }
 
   @media (max-width: 860px) {

@@ -93,15 +93,19 @@ const directions = ['normal', 'reverse', 'normal'];
     filter: grayscale(1);
     transition: opacity 0.25s var(--ease-editorial);
   }
-  .logo-row__item:hover img {
-    opacity: 1;
+  @media (hover: hover) and (pointer: fine) {
+    .logo-row__item:hover img {
+      opacity: 1;
+    }
   }
   @keyframes logo-scroll {
     from { transform: translate3d(0, 0, 0); }
     to { transform: translate3d(-50%, 0, 0); }
   }
-  .logo-row:hover .logo-row__track {
-    animation-play-state: paused;
+  @media (hover: hover) and (pointer: fine) {
+    .logo-row:hover .logo-row__track {
+      animation-play-state: paused;
+    }
   }
   @media (prefers-reduced-motion: reduce) {
     .logo-row__track { animation: none; }

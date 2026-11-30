@@ -90,8 +90,10 @@ const socialLinks = [
     from { transform: translate3d(0, 0, 0); }
     to { transform: translate3d(-50%, 0, 0); }
   }
-  .marquee:hover .marquee__track {
-    animation-play-state: paused;
+  @media (hover: hover) and (pointer: fine) {
+    .marquee:hover .marquee__track {
+      animation-play-state: paused;
+    }
   }
   @media (prefers-reduced-motion: reduce) {
     .marquee__track { animation: none; }
@@ -131,9 +133,11 @@ const socialLinks = [
     border-bottom: 1px solid transparent;
     white-space: nowrap;
   }
-  .site-footer__links a:hover {
-    border-bottom-color: var(--color-mark);
-    color: var(--color-mark);
+  @media (hover: hover) and (pointer: fine) {
+    .site-footer__links a:hover {
+      border-bottom-color: var(--color-mark);
+      color: var(--color-mark);
+    }
   }
   .site-footer__bottom {
     display: flex;
@@ -158,8 +162,10 @@ const socialLinks = [
     color: rgba(247, 247, 244, 0.55);
     transition: color 0.15s ease;
   }
-  .site-footer__social a:hover {
-    color: var(--color-mark);
+  @media (hover: hover) and (pointer: fine) {
+    .site-footer__social a:hover {
+      color: var(--color-mark);
+    }
   }
 
   @media (max-width: 720px) {

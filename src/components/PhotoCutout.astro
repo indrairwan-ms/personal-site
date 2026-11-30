@@ -34,8 +34,10 @@ const {
     transform: rotate(var(--rotate));
     transition: transform 0.35s var(--ease-editorial);
   }
-  .photo-cutout:hover {
-    transform: rotate(0deg) scale(1.05);
+  @media (hover: hover) and (pointer: fine) {
+    .photo-cutout:hover {
+      transform: rotate(0deg) scale(1.05);
+    }
   }
   .photo-cutout img {
     width: 100%;

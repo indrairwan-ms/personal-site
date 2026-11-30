@@ -116,8 +116,20 @@ function formatDate(d: Date) {
     color: var(--color-text);
     transition: background 0.2s var(--ease-editorial);
   }
-  .latest-post__card:hover {
-    background: rgba(var(--color-mark-rgb), 0.06);
+  @media (hover: hover) and (pointer: fine) {
+    .latest-post__card:hover {
+      background: rgba(var(--color-mark-rgb), 0.06);
+    }
+  }
+  .latest-post__card,
+  .post-item {
+    -webkit-tap-highlight-color: transparent;
+  }
+  .latest-post__card:active {
+    background: rgba(var(--color-mark-rgb), 0.1);
+  }
+  .post-item:active {
+    background: rgba(var(--color-mark-rgb), 0.05);
   }
   .latest-post__title {
     display: block;
@@ -147,8 +159,10 @@ function formatDate(d: Date) {
     font-family: var(--font-accent);
     transition: transform 0.25s var(--ease-editorial);
   }
-  .latest-post__card:hover .latest-post__arrow {
-    transform: translateX(6px);
+  @media (hover: hover) and (pointer: fine) {
+    .latest-post__card:hover .latest-post__arrow {
+      transform: translateX(6px);
+    }
   }
 
   .post-list-wrap {
@@ -188,7 +202,9 @@ function formatDate(d: Date) {
     font-size: 0.95rem;
     max-width: 60ch;
   }
-  .post-item:hover .post-item__title { color: var(--color-mark); }
+  @media (hover: hover) and (pointer: fine) {
+    .post-item:hover .post-item__title { color: var(--color-mark); }
+  }
 
   @media (max-width: 860px) {
     .blog-hero { grid-template-columns: 1fr; }
