@@ -20,7 +20,7 @@ If you’ve been paying attention to the case over the last decade, you probably
 
 This is about that tiredness, and why I don’t think it’s a reason to quit.
 
-How did we get here? Malaysians spent years dragging the 1MDB story into daylight.
+For a while, it looked like the system worked.
 
 > **How we got here**
 >
@@ -34,7 +34,7 @@ How did we get here? Malaysians spent years dragging the 1MDB story into dayligh
 
 *Bersih 4 rally, Kuala Lumpur, 29 August 2015. Photo: [Apa masalah](https://commons.wikimedia.org/wiki/File:Bersih_4_29082015.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped, via Wikimedia Commons.*
 
-To be fair, it isn’t a total loss. Najib was convicted again last year in the main 1MDB case, and, pending his appeal, another 15 years is waiting for him once the house arrest ends. Whether he ever serves it is anyone’s guess.
+To be fair, it isn’t a total loss. Najib was convicted again in December 2025 in the main 1MDB case, and, pending his appeal, another 15 years is waiting for him once the house arrest ends. Whether he ever serves it is anyone’s guess.
 
 In the end, the fight might just fizzle out with a whimper.
 
@@ -48,11 +48,11 @@ Next door, Indonesia is having its [worst forest fires in years](https://www.the
 
 Students in Jakarta marched in gas masks behind a sign that read “If we burn, you burn with us”, demanding that the government declare the fires a national disaster. Jakarta deployed thousands of police and resisted making the declaration, insisting it could handle things on its own.
 
-The demonstrations have since expanded into calls for affordability, governance, and accountability—yet the unrest continues with little commitment to real change from the top.
+The demonstrations have since expanded into calls for affordability, governance, and accountability. Yet the unrest continues, with little commitment to real change from the top.
 
 In France, high school students began blockading their own schools in September over crumbling buildings, missing teachers, and terrible study conditions. Within weeks, roughly 400 *lycées* were disrupted, and universities joined in.
 
-Student unions put a €10 billion price tag on what schools and universities needed. The government offered an admissions overhaul, some extra university places, and building funds that turned out to be mostly loans—an offer one student leader dismissed as [“smoke and mirrors.”](https://www.ibtimes.co.uk/france-school-protests-students-reject-macron-reforms-1829568)
+Student unions put a €10 billion price tag on what schools and universities needed. The government offered an admissions overhaul, some extra university places, and building funds that turned out to be mostly loans. One student leader dismissed the offer as [“smoke and mirrors.”](https://www.ibtimes.co.uk/france-school-protests-students-reject-macron-reforms-1829568)
 
 When the students kept marching, the government answered with 70,000 police on the streets. [Thousands of students, many of them minors, have been detained](https://en.wikipedia.org/wiki/2026_French_lyc%C3%A9e_protests), and any pupil caught joining a blockade now has their parents summoned to school.
 
@@ -74,7 +74,7 @@ Each of these instances feels like the same pattern on a loop. People push, the 
 
 ## Small wins still count
 
-We can’t say the needle hasn’t moved at all. We did vote out a coalition that had run the country since Merdeka, and a former Prime Minister did spend more than three years in prison. French teenagers have already forced a promise of 15,000 extra university places out of a government whose first answer was an online consultation.
+We can’t say the needle hasn’t moved at all. We did vote out a coalition that had run the country since Merdeka, and a former Prime Minister did spend more than four years in prison. French teenagers have already forced a promise of 15,000 extra university places out of a government whose first answer was an online consultation.
 
 Even in Syria, where the regime fought hardest to make sure 2011 never happened again, the people who rose up waited 13 years, through a war that killed hundreds of thousands, before Assad fled.
 
@@ -82,9 +82,9 @@ That’s what progress looks like most of the time: small, slow, painfully expen
 
 The trouble is that the small stuff is hard to feel when the big stuff keeps going the other way. We’ve had enough concessions, enough promises to “keep monitoring,” and enough middle-ground positions to make us start asking, “What’s the point?” You did everything the right way, and the people at the top still found a side door. It’s all so tiring.
 
-## What *jihad* actually means
+## What *jihad* means
 
-I’ve been thinking about that tiredness in terms of a word: *jihad*. I know, you might be flinching right now. Stay with me, even if you’re not Muslim—most faiths have a word for this kind of struggle.
+I’ve been thinking about that tiredness in terms of a word: *jihad*. I know, you might be flinching right now. Stay with me, even if you’re not Muslim. Most faiths have a word for this kind of struggle.
 
 Before the word gained its notoriety in the Western world, it had a simple meaning: to strive, to push yourself hard. Islamic law also uses it for armed fighting, but it always carried the sense of a righteous struggle. Between those who’ve used it to justify violence and cable news, however, it has been twisted into a synonym for terrorism.
 
@@ -92,15 +92,17 @@ One of the clearest uses in the Quran comes from Surah Al-Furqan, revealed in Me
 
 The Prophet himself named the best *jihad*: speaking up for justice before a tyrannical ruler (as reported by [Abu Dawud](https://sunnah.com/abudawud:4344) and [Tirmidhi](https://sunnah.com/tirmidhi:2174)). By that measure, someone who speaks out against injustice is far closer to the word’s true meaning than any act of violence done in its name.
 
-The more I sit with this, the more I think struggle is simply the cost of having a conscience. Everyone pays it, and the only thing that changes is the amount. The bigger the rot we push against—whether that’s kleptocracy at home or imperial foreign policy abroad—the harder it pushes back. We have to make peace with the chance that we’ll spend our whole lives pushing on something that might not even fall in our lifetime.
+The more I sit with this, the more I come back to one idea.
 
 > Struggle is simply the cost of having a conscience.
+
+Everyone pays it, and the only thing that changes is the amount. The bigger the rot we push against—whether that’s kleptocracy at home or imperial foreign policy abroad—the harder it pushes back. We have to make peace with the chance that we’ll spend our whole lives pushing on something that might not even fall in our lifetime.
 
 ## *Sabr*: holding your ground
 
 In Islam, there is the concept of *sabr*, often said to be half a Muslim’s faith. We usually translate *sabr* as patience, but it’s closer to holding your ground under pressure without breaking. Those who have *sabr* are promised [“good news” (2:155)](https://quran.com/2/155).
 
-What is that good news? That your perseverance counts, whatever the outcome. It’s not a promise that the corrupt will fall while we’re still alive, or that the establishment will grow a conscience. It’s not a guarantee that wrongdoers won’t find their way back to the top, again and again. It’s for the people who are losing ground. God knows how draining it is to swim against the current, and how fast despair sets in when power keeps protecting its own.
+What is that good news? That your perseverance counts, whatever the outcome. The corrupt may not fall while we’re still alive. The establishment may never grow a conscience, and wrongdoers may find their way back to the top, again and again. The promise is for the people who are losing ground anyway. God knows how draining it is to swim against the current, and how fast despair sets in when power keeps protecting its own.
 
 > **The way through, as a cycle**
 >
@@ -123,7 +125,7 @@ You have to strive against your own self, what Muslims call *jihad al-nafs*. If 
 
 ### Keep speaking up
 
-Those in power count on your short attention span. In two weeks there’ll be a fresh scandal, and today’s uproar will feel like old news—so [keep naming it plainly](/blog/dont-look-away/), even when you feel like a broken record. Repeat it until it sticks.
+Those in power count on your short attention span. In two weeks there’ll be a fresh scandal, and today’s uproar will feel like old news. So [keep naming it plainly](/blog/dont-look-away/), even when you feel like a broken record. Repeat it until it sticks.
 
 ### Work where your weight counts
 
@@ -135,8 +137,10 @@ Institutions rarely change because someone appealed to their conscience. They ch
 
 ## The long game
 
-[Systems like this](/blog/deconstructing-a-system-me-vs-we/) are built to wear you down until you go numb and stop caring, because a numb public costs nothing to manage. If you treat this like a sprint, you’ll burn out before they even blink. The day you throw your hands up, they’ve won without lifting a finger.
+[Systems like this](/blog/deconstructing-a-system-me-vs-we/) are built to wear you down until you go numb and stop caring.
 
 > A numb public costs nothing to manage.
+
+If you treat this like a sprint, you’ll burn out before they even blink. The day you throw your hands up, they’ve won without lifting a finger.
 
 So if you’re exhausted right now, it means you still care. And caring is what they need you to lose. Take a breath, lower your expectations for this year, raise them for the next twenty, and get back to work.

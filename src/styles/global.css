@@ -7,6 +7,9 @@
   --color-text-soft: #4a4742;
   --color-mark: #e5271a;
   --color-mark-rgb: 229, 39, 26;
+  /* Same red, a touch darker, for TEXT only: #e5271a is 4.2:1 on the base
+     (under WCAG AA 4.5:1); this is ~4.8:1. Graphic marks keep --color-mark. */
+  --color-mark-text: #d42318;
   --color-highlight: #f5e663;
   --color-line: #dedad2;
 
@@ -72,7 +75,7 @@ p:last-child { margin-bottom: 0; }
   font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--color-mark);
+  color: var(--color-mark-text);
   margin: 0 0 1rem;
   white-space: nowrap;
 }

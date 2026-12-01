@@ -132,14 +132,16 @@ function formatDate(d: Date) {
   }
   .post__body :global(p) { margin-bottom: 1.4em; }
   .post__body :global(a) {
-    color: var(--color-mark);
+    color: var(--color-mark-text);
     text-decoration-thickness: 1px;
   }
   .post__body :global(blockquote p) { margin-bottom: 0.4em; }
   /* Info boxes: a blockquote that holds a list (timeline, glossary) renders
      as a strip of lined notebook paper taped into the page. */
   .post__body :global(blockquote:has(> ul)) {
-    --rule: 1.9em;
+    /* Whole pixels: a fractional rule (e.g. 29.4px on phones) gets rounded by
+       the browser per tile, so the ruled lines drift off the text lines. */
+    --rule: round(1.9em, 1px);
     position: relative;
     margin: 2.5em 0 2em;
     padding: var(--rule) 1.4em calc(var(--rule) * 0.6) 3.4em;
@@ -173,7 +175,7 @@ function formatDate(d: Date) {
     line-height: var(--rule);
     text-transform: uppercase;
     letter-spacing: 0.06em;
-    color: var(--color-mark);
+    color: var(--color-mark-text);
     margin: 0;
   }
   .post__body :global(blockquote:has(> ul) > p:first-child strong) { font-weight: 400; }
