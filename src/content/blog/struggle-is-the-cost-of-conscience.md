@@ -18,10 +18,6 @@ I watched the clips of that news and felt tired in a way a good night’s sleep 
 
 If you’ve been paying attention to the case over the last decade, you probably know the feeling. You read the reports, you shared the threads, you voted, you argued with relatives at weddings, and then you watched the result get undone one court filing at a time.
 
-This is about that tiredness, and why I don’t think it’s a reason to quit.
-
-For a while, it looked like the system worked.
-
 > **How we got here**
 >
 > - **2018:** We voted out a coalition that had run the country since Merdeka.
@@ -37,6 +33,8 @@ For a while, it looked like the system worked.
 To be fair, it isn’t a total loss. Najib was convicted again in December 2025 in the main 1MDB case, and, pending his appeal, another 15 years is waiting for him once the house arrest ends. Whether he ever serves it is anyone’s guess.
 
 In the end, the fight might just fizzle out with a whimper.
+
+This is about that tiredness, and why I don’t think it’s a reason to quit.
 
 ## The same shrug, everywhere
 
