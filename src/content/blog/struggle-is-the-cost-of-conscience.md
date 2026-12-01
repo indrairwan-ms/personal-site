@@ -34,8 +34,6 @@ To be fair, it isn’t a total loss. Najib was convicted again in December 2025 
 
 In the end, the fight might just fizzle out with a whimper.
 
-This is about that tiredness, and why I don’t think it’s a reason to quit.
-
 ## The same shrug, everywhere
 
 Next door, Indonesia is having its [worst forest fires in years](https://www.thestar.com.my/news/world/2026/10/28/indonesian-students-protest-over-forest-fires-prabowo-policies), and we’ve been breathing the smoke all the way to KL.
@@ -69,6 +67,8 @@ This isn’t a new phenomenon. Remember the Arab Spring? In December 2010, a Tun
 Egypt’s army took over again in 2013, and Sisi still runs the country. Tunisia, the one everybody held up as the success story, lost its democracy in 2021 when its own president suspended parliament and took control. Nearly sixteen years on, the regimes have learned exactly how to make sure 2011 never happens again.
 
 Each of these instances feels like the same pattern on a loop. People push, the people in charge give up the smallest thing they can, and then they wait for everyone to go home. Different countries, same shrug.
+
+It all feels very tiring, I know, but I don’t think it’s a reason to quit.
 
 ## Small wins still count
 
