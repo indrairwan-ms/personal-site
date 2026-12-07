@@ -21,8 +21,13 @@
   --max-width: 78rem;
   --gutter: clamp(1.25rem, 4vw, 3rem);
 
-  --ease-editorial: cubic-bezier(0.4, 0, 0.2, 1);
-  --dur-reveal: 0.8s;
+  /* Strong ease-out: entrances arrive fast and settle, rather than the
+     generic Material curve that spent its first frames barely moving. */
+  --ease-editorial: cubic-bezier(0.23, 1, 0.32, 1);
+  /* Pen-stroke draws (scribbles, circles, highlights) accelerate and
+     decelerate like a hand; a hard ease-out made them lurch then crawl. */
+  --ease-draw: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-reveal: 0.5s;
   --dur-caret: 0.35s;
 }
 
@@ -127,7 +132,7 @@ p:last-child { margin-bottom: 0; }
   stroke-linejoin: round;
   stroke-dasharray: 40;
   stroke-dashoffset: 40;
-  transition: stroke-dashoffset var(--dur-caret) var(--ease-editorial);
+  transition: stroke-dashoffset var(--dur-caret) var(--ease-draw);
 }
 .caret-mark.in-view path {
   stroke-dashoffset: 0;
@@ -138,7 +143,7 @@ p:last-child { margin-bottom: 0; }
 --------------------------------------------------------------- */
 .reveal {
   opacity: 0;
-  transform: translateY(25px);
+  transform: translateY(16px);
   transition: opacity var(--dur-reveal) var(--ease-editorial),
               transform var(--dur-reveal) var(--ease-editorial);
 }
@@ -163,8 +168,10 @@ p:last-child { margin-bottom: 0; }
 .reveal-after-heading {
   opacity: 0;
   transform: translateY(14px);
-  transition: opacity var(--dur-reveal) var(--ease-editorial) 0.2s,
-              transform var(--dur-reveal) var(--ease-editorial) 0.2s;
+  /* Starts ~0.12s after the final heading begins and lands ~0.12s after
+     it does, so it follows the headline instead of trailing it. */
+  transition: opacity 0.3s var(--ease-editorial) 0.12s,
+              transform 0.3s var(--ease-editorial) 0.12s;
 }
 [data-corrected-heading].step-3 ~ .reveal-after-heading {
   opacity: 1;
