@@ -16,7 +16,7 @@ const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.ur
       I Am Indra<span class="site-header__caret">^</span>
     </a>
     <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
-      <span>Menu</span>
+      <span id="nav-toggle-label">Menu</span>
     </button>
     <nav class="site-nav" id="site-nav">
       <ul>
@@ -75,6 +75,8 @@ const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.ur
     font-size: 0.78rem;
     letter-spacing: 0.08em;
     cursor: pointer;
+    min-width: 6.4em;
+    justify-content: center;
   }
   .site-nav ul {
     list-style: none;
@@ -123,7 +125,6 @@ const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.ur
   @media (max-width: 900px) {
     .nav-toggle { display: inline-flex; }
     .site-nav {
-      display: none;
       position: absolute;
       left: 0;
       right: 0;
@@ -131,8 +132,31 @@ const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.ur
       background: var(--color-base);
       border-bottom: 1px solid var(--color-line);
       padding: 1.25rem var(--gutter) 1.75rem;
+      opacity: 0;
+      transform: translateY(-8px);
+      transform-origin: top;
+      visibility: hidden;
+      /* close: slightly faster; visibility flips after the fade so it stays visible while leaving */
+      transition:
+        opacity 150ms cubic-bezier(0.23, 1, 0.32, 1),
+        transform 150ms cubic-bezier(0.23, 1, 0.32, 1),
+        visibility 0s linear 150ms;
     }
-    .site-nav.is-open { display: block; }
+    .site-nav.is-open {
+      opacity: 1;
+      transform: translateY(0);
+      visibility: visible;
+      transition:
+        opacity 200ms cubic-bezier(0.23, 1, 0.32, 1),
+        transform 200ms cubic-bezier(0.23, 1, 0.32, 1),
+        visibility 0s;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .site-nav,
+      .site-nav.is-open {
+        transform: none;
+      }
+    }
     .site-nav ul {
       flex-direction: column;
       gap: 1.1rem;
@@ -141,10 +165,32 @@ const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.ur
 </style>
 
 <script>
+  const header = document.querySelector('.site-header');
   const toggle = document.getElementById('nav-toggle');
+  const label = document.getElementById('nav-toggle-label');
   const nav = document.getElementById('site-nav');
-  toggle?.addEventListener('click', () => {
-    const isOpen = nav?.classList.toggle('is-open');
-    toggle.setAttribute('aria-expanded', String(!!isOpen));
+
+  const setOpen = (open: boolean) => {
+    nav?.classList.toggle('is-open', open);
+    toggle?.setAttribute('aria-expanded', String(open));
+    if (label) label.textContent = open ? 'Close' : 'Menu';
+  };
+  const isOpen = () => nav?.classList.contains('is-open') ?? false;
+
+  toggle?.addEventListener('click', () => setOpen(!isOpen()));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && isOpen()) {
+      setOpen(false);
+      (toggle as HTMLElement | null)?.focus();
+    }
+  });
+
+  document.addEventListener('pointerdown', (e) => {
+    if (isOpen() && header && !header.contains(e.target as Node)) setOpen(false);
+  });
+
+  nav?.addEventListener('click', (e) => {
+    if ((e.target as HTMLElement).closest('a')) setOpen(false);
   });
 </script>
