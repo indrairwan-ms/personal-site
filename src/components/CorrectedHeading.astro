@@ -32,7 +32,7 @@ const { draft, correction, final, tag: Tag = 'h1', variant = 'dark', size = 'com
     margin: 0 0 0.6rem;
     opacity: 0;
     transform: translateY(10px);
-    transition: opacity 0.5s var(--ease-editorial), transform 0.5s var(--ease-editorial);
+    transition: opacity 0.25s var(--ease-editorial), transform 0.25s var(--ease-editorial);
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -49,7 +49,7 @@ const { draft, correction, final, tag: Tag = 'h1', variant = 'dark', size = 'com
     text-decoration-line: line-through;
     text-decoration-color: transparent;
     text-decoration-thickness: 2px;
-    transition: text-decoration-color 0.55s var(--ease-editorial);
+    transition: text-decoration-color 0.25s var(--ease-editorial);
   }
   .corrected.step-1 .corrected__draft-text {
     text-decoration-color: var(--color-mark);
@@ -62,7 +62,7 @@ const { draft, correction, final, tag: Tag = 'h1', variant = 'dark', size = 'com
     color: var(--color-mark);
     opacity: 0;
     transform: translateY(6px) rotate(-3deg);
-    transition: opacity 0.4s var(--ease-editorial), transform 0.4s var(--ease-editorial);
+    transition: opacity 0.3s var(--ease-editorial), transform 0.3s var(--ease-editorial);
     display: inline-block;
   }
   .corrected.step-2 .corrected__correction {
@@ -73,7 +73,7 @@ const { draft, correction, final, tag: Tag = 'h1', variant = 'dark', size = 'com
   .corrected__final {
     opacity: 0;
     transform: translateY(16px);
-    transition: opacity 0.6s var(--ease-editorial), transform 0.6s var(--ease-editorial);
+    transition: opacity 0.3s var(--ease-editorial), transform 0.3s var(--ease-editorial);
   }
   .corrected--large .corrected__final { font-size: clamp(2.6rem, 6.5vw, 5.2rem); }
   .corrected--compact .corrected__final { font-size: clamp(2.2rem, 5.5vw, 3.8rem); }
@@ -104,7 +104,9 @@ const { draft, correction, final, tag: Tag = 'h1', variant = 'dark', size = 'com
       return;
     }
     const steps = ['step-0', 'step-1', 'step-2', 'step-3'];
-    const delays = [150, 300, 450, 450];
+    // Draft in, strike, correction, final: ~160ms apart so each beat still
+    // reads in order, with the final heading settled by ~0.8s.
+    const delays = [60, 160, 160, 120];
     let total = 0;
     steps.forEach((cls, i) => {
       total += delays[i];
