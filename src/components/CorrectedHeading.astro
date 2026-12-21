@@ -75,8 +75,16 @@ const { draft, correction, final, tag: Tag = 'h1', variant = 'dark', size = 'com
     transform: translateY(16px);
     transition: opacity 0.3s var(--ease-editorial), transform 0.3s var(--ease-editorial);
   }
-  .corrected--large .corrected__final { font-size: clamp(2.6rem, 6.5vw, 5.2rem); }
-  .corrected--compact .corrected__final { font-size: clamp(2.2rem, 5.5vw, 3.8rem); }
+  .corrected--large .corrected__final {
+    font-size: clamp(2.6rem, 6.5vw, 5.2rem);
+    letter-spacing: var(--track-display);
+    line-height: var(--leading-display);
+  }
+  .corrected--compact .corrected__final {
+    font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+    letter-spacing: var(--track-display);
+    line-height: var(--leading-display);
+  }
 
   .corrected.step-3 .corrected__final {
     opacity: 1;
