@@ -159,6 +159,8 @@ function formatDate(d: Date) {
     font-family: var(--font-display);
     font-weight: 700;
     font-size: clamp(1.4rem, 3vw, 2rem);
+    letter-spacing: var(--track-section);
+    line-height: var(--leading-section);
   }
   .latest-post__dek {
     display: block;
@@ -221,9 +223,10 @@ function formatDate(d: Date) {
     font-family: var(--font-display);
     font-weight: 700;
     font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+    letter-spacing: var(--track-small);
   }
   .post-item__date { grid-column: 1; grid-row: 1; }
-  .post-item__title { grid-column: 2; grid-row: 2; line-height: 1.15; }
+  .post-item__title { grid-column: 2; grid-row: 2; line-height: var(--leading-small); }
   :global(.post-item__cover) {
     grid-column: 1;
     grid-row: 2 / span 2;
